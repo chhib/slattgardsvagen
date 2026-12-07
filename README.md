@@ -21,8 +21,8 @@ samlade på ett ställe.
   - att gatan ingår i huvudnätet för bil och buss
 
   Stadens uttalade syfte med höjningarna var att motverka längre restider. Trafiknämnden beslutade om
-  hastighetsplanen i september 2015. Åtgärder vid korsningarna godkändes 2017, och skylten kom troligen 2017–18. Nu gällande föreskrift är 0180 2023:02318.
-  Den första 40-föreskriften har vi inte hittat.
+  hastighetsplanen i september 2015. Åtgärder vid korsningarna godkändes 2017. 40 började
+  gälla den 4 maj 2019 (0180 2019:02748). Nu gällande föreskrift är 0180 2023:02318.
 - **Bullervillkoret.** Enligt staden ska en gata med 56–65 dBA inte få högre hastighet förrän
   bullret har utretts och åtgärder har vidtagits. Längs gatan har man mätt 60–65 dB(A). Någon
   sådan utredning har vi inte hittat.
