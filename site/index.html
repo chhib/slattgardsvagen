@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slättgårdsvägen: bredd och 40</title>
+<meta name="claude:search" content="En kort genomgång, för mobilen, av varför en bred villagata i Stockholm planerades så bred på 1930-talet och varför den har 40 km/h. Innehåller en tidslinje, ett utsnitt ur en gammal stadsplanekarta, citat ur stadens dokument och en jämförelse med en grannagata. Läses som en kommunal planhandling i ockra och grönt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE document for neighbours: calm, factual, quotes carry the weight
+   IDEA a 1930s Stockholm town-plan sheet: ochre plots, green parks, cream street, red boundary
+   PICTURE the 1939 plan map crop of the street, then a timeline with hanging years
+   COLOUR white ground, plan ochre #e2b93b, park green #23786d, red line #c0392b; night: deep green-black
+   TYPE Archivo Narrow 700 for heads + Archivo body
+   LAYOUT one column at phone width; at 900px+ map beside the answer, text max 680px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a18);--ink:light-dark(#1b1f1e,#ecefe9);--soft:light-dark(#55605d,#a9b5b0);--ochre:light-dark(#e2b93b,#d9b246);--ochrebg:light-dark(#fbf3d9,#2a2716);--green:light-dark(#23786d,#5cc2b2);--greenbg:light-dark(#e6f2ef,#15302b);--red:light-dark(#c0392b,#ff7a6b);--line:light-dark(#dfe3e0,#2a3a36)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(26px,5vw,56px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+.text{max-width:680px}
+h1,h2,h3{font-family:"Archivo Narrow",Archivo,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,7.5vw,50px)}
+h2{font-size:clamp(25px,5.4vw,32px);margin-bottom:14px}
+h3{font-size:20px;margin:22px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--green);text-underline-offset:3px}
+.top{background:var(--ochrebg);border-bottom:4px solid var(--ochre)}
+.lede{font-size:clamp(18px,4.4vw,21px);margin-top:16px}
+.answers{display:grid;gap:12px;margin-top:22px}
+.ans{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.ans b{display:block;font-family:"Archivo Narrow",sans-serif;font-size:21px;line-height:1.15;margin-bottom:4px}
+.ans.w b{color:var(--green)}
+.ans.s b{color:var(--red)}
+.ans p{margin:0}
+figure{margin:0}
+.map img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.45}
+.split{display:grid;gap:26px}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}}
+blockquote{margin:14px 0 18px;padding:12px 16px;border-left:4px solid var(--green);background:var(--greenbg);border-radius:0 8px 8px 0;font-size:16px}
+blockquote cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:6px}
+.time{list-style:none;margin:8px 0 0;padding:0}
+.time li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.time .y{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:24px;line-height:1.1;color:var(--green);white-space:nowrap}
+.time li.k .y{color:var(--red)}
+.time p{margin:0;font-size:16px}
+.alt{background:var(--greenbg)}
+.cmp{width:100%;border-collapse:collapse;font-size:16px;margin:10px 0 6px}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+.cmp th{font-family:"Archivo Narrow",sans-serif;font-size:17px}
+.cmp td:first-child{color:var(--soft);width:34%}
+.big{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:clamp(34px,9vw,48px);line-height:1;color:var(--red);white-space:nowrap}
+.db{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin:16px 0 20px}
+.db div{border-top:3px solid var(--red);padding-top:8px}
+.db span{display:block;font-size:15px;color:var(--soft);margin-top:4px}
+.do{background:var(--ochrebg);border:1px solid var(--ochre);border-radius:10px;padding:16px 18px;margin-top:18px}
+.do p:last-child{margin:0}
+.src{font-size:15px;padding-left:1.1em}
+.src li{margin-bottom:8px}
+.note{font-size:14px;color:var(--soft)}
+footer{border-top:4px solid var(--ochre)}
+@media(max-width:600px){.cmp{font-size:15px}.cmp td:first-child{width:30%}.time li{grid-template-columns:3.8em minmax(0,1fr);gap:10px}.time .y{font-size:21px}}
+</style>
+</head>
+<body>
+
+<header class="band top">
+ <div class="wrap">
+  <div class="text">
+   <h1>Varför är Slättgårdsvägen så bred, och varför 40?</h1>
+   <p class="lede">Vi läste stadens egna planer och trafikbeslut. Båda frågorna har dokumenterade svar.</p>
+  </div>
+  <div class="answers text">
+   <div class="ans w"><b>Bredden är planerad</b><p>Vägen ritades som en av Mälarhöjdens huvudgator i stadsplanen 1938–39, med en extra remsa för trafik. Den skulle gå ut till Södertäljevägen.</p></div>
+   <div class="ans w"><b>40 kom 2015, beslutades 2023</b><p>Stadens skäl var gatans utformning: glest med hus, bred sektion, separerad gång- och cykelbana och få korsningspunkter. Gatan ingår dessutom i huvudnätet för bil och buss, och syftet var restider.</p></div>
+   <div class="ans s"><b>Bullervillkoret verkar inte uppfyllt</b><p>Staden skrev att en gata med 56–65 dBA inte ska få högre hastighet förrän bullret utretts och åtgärder gjorts. Längs gatan har man mätt 60–65 dBA. Någon sådan utredning har vi inte hittat.</p></div>
+  </div>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap split">
+  <figure class="map">
+   <img src="karta-1939.jpg" alt="Utsnitt ur stadsplanekartan Pl 1137B från 1939: Slättgårdsvägen går diagonalt, tydligt bredare än sidogatorna, med en gul mittremsa på den södra delen." width="900" height="736">
+   <figcaption>Stadsplanen för Mälarhöjden (Pl 1137B), ritad 23 december 1938 och fastställd 14 oktober 1939. Slättgårdsvägen är den breda diagonalen. Den gula remsan i gatans mitt är enligt teckenförklaringen "område för trafikändamål". De gröna kanterna är "gatuplantering".</figcaption>
+  </figure>
+  <div class="text">
+   <h2>Bredden: ritad som huvudgata redan 1938</h2>
+   <p>På stadsplanekartan är Slättgårdsvägen den bredaste gatan i hela Mälarhöjden. Mätt mot kartans skalstock är gatan ungefär 25–30 meter mellan tomtgränserna, mot cirka 11 meter för en vanlig sidogata. På den södra delen delas gatan av en gul mittremsa på 6–8 meter, med en körbana på var sida. Kartan är en grov skanning, så räkna med ±20 %.</p>
+   <blockquote>"Gatunätet är slingrigt och huvudgatorna löper samman i en plats för spårvägsslinga. Slättgårdsvägen planerades som en av huvudgatorna och drogs över Slättens gårds till Södertäljevägen."<cite>Planbeskrivning 2016-15389, s. 15</cite></blockquote>
+   <p>Var det tänkt som en allé? Troligen inte. Kartan har en egen färg för planteringar: grönt betyder "gatuplantering", och sådana gröna remsor löper längs kanterna på i stort sett alla gator, även Slättgårdsvägen. Mittremsan är i stället gul, och enligt teckenförklaringen betyder gult "område för trafikändamål". Samma gula färg har Hägerstensvägen, där spårvagnen gick. Vad mittremsan skulle användas till står inte i planen. Att den var reserverad för spårväg är vår tolkning, inte något som står skrivet.</p>
+   <p>Idag beskrivs vägen som "en tillfartsväg till Mälarhöjden från det övergripande vägnätet" med cirka 4 000 fordon per dygn (planbeskrivning 2011-11878).</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="text">
+   <h2>Från stadsplan till 40-skylt</h2>
+   <ol class="time">
+    <li><span class="y">1939</span><p>Stadsplanen för Mälarhöjden fastställs. Slättgårdsvägen blir en av huvudgatorna, bred och med en extra trafikremsa.</p></li>
+    <li><span class="y">1965</span><p>Mälarhöjden får tunnelbana. Samma år flyttar en ny plan (Pl 6298) vägens anslutning västerut till Bredängsvägen.</p></li>
+    <li><span class="y">2013</span><p>Cirka 4 000 fordon per dygn. Vid skolan har hastigheten sänkts till 30.</p></li>
+    <li class="k"><span class="y">2015</span><p>Stadens pilotprojekt för en ny hastighetsplan föreslår att gatan höjs från 30 till 40 km/h, med 30 kvar vid skolan. Boende och förskolor protesterar, och norra delen får behålla 30.</p></li>
+    <li class="k"><span class="y">2023</span><p>Föreskrift 0180 2023:02318, beslutad 2 juni: 40 km/h från Johannisdalsberget söderut till Slättens gård.</p></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="text">
+   <h2>Stadens skäl för 40</h2>
+   <blockquote>"Delvis glest med hus längs gatan, bred sektion, separerad gång- och cykelbana och relativt få korsningspunkter motiverar höjd hastighet från 30 till 40 km/tim på sträckan som helhet. Sträckan ingår i cykelplanens huvudstråk och fordonstrafikens huvudnät, vilket innebär framkomlighetsanspråk från bil- och busstrafik liksom cykeltrafik."<cite>Pilotprojekt Hastighetsplan Stockholm, slutrapport mars 2015, s. 68</cite></blockquote>
+   <blockquote>"Syftet med höjda hastighetsgränser är att motverka negativa effekter på restider"<cite>Trafikkontorets tjänsteutlåtande till trafiknämnden, 2015</cite></blockquote>
+   <p>Höjningen hade villkor. Övergångsställena skulle säkras först, med särskilt fokus på vägen till och från Mälarhöjdens skola: "Ingen höjning planeras innan åtgärder genomförts."</p>
+   <p class="note">Notera: staden säger inte att 30 är omöjligt att hålla. Meningen om att det "krävs åtgärder för att nå hastighetsefterlevnad av 30 km/tim" gäller sträckan vid skolan och vid korsningarna.</p>
+
+   <h3>Jämför med Mälarhöjdsvägen, som fick 30</h3>
+   <table class="cmp">
+    <thead><tr><th></th><th>Slättgårdsvägen</th><th>Mälarhöjdsvägen</th></tr></thead>
+    <tbody>
+     <tr><td>Huvudnät för bil och buss</td><td>Ja</td><td>Ja</td></tr>
+     <tr><td>Bebyggelse</td><td>"Delvis glest", men tätare i söder</td><td>Tätt, många utfarter</td></tr>
+     <tr><td>Cykel</td><td>Separerad gång- och cykelbana</td><td>Ingen separerad</td></tr>
+     <tr><td>Bredd enligt staden</td><td>"Bred sektion"</td><td>"Bred sektion" i rapporten, "smalt gaturum" i remissvaret</td></tr>
+     <tr><td>Resultat</td><td>40 (30 vid skolan)</td><td>30</td></tr>
+    </tbody>
+   </table>
+   <p>Staden beskriver Mälarhöjdsvägen på två motstridiga sätt. Rapporten medger också att södra Slättgårdsvägen har tätare bebyggelse och fler utfarter. Det gör gränsdragningen mindre självklar än den ser ut.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="text">
+   <h2>Bullret: villkoret som saknas</h2>
+   <div class="db">
+    <div><span class="big">56–65</span><span>dBA: intervallet där staden kräver utredning före höjning</span></div>
+    <div><span class="big">60–65</span><span>dB(A) dygnsekvivalent uppmätt längs gatan (detaljplan 2011-11878)</span></div>
+   </div>
+   <blockquote>"om gator som har bullernivåer över eller i närheten av gränsvärdena (56-65 dBA) föreslås få höjd hastighet så måste konsekvenserna av en höjning utredas och åtgärder vidtas för att komma tillrätta med eventuellt förvärrade bullerproblem."<cite>Trafikkontorets tjänsteutlåtande, 2015</cite></blockquote>
+   <blockquote>"Även fördjupade utredningar avseende vilka konsekvenser de föreslagna höjningarna ger på buller, vibrationer och luftkvalité krävs innan höjning genomförs."<cite>Trafikkontorets PM, 30 april 2015</cite></blockquote>
+   <p>Hastighetsplanens post om Slättgårdsvägen nämner inte buller alls. Någon bullerutredning för gatan har vi inte hittat, och inte heller underlaget till beslutet 2023.</p>
+   <p>Var realistisk om effekten. Staden räknar med att en sänkning från 50 till 40 ger ungefär 1 dB lägre genomsnittligt buller, och 40 till 30 bör ge ungefär lika mycket. Det som märks mest är de högsta topparna, när enstaka bilar kör fort. Där mätte planen 2011 80–85 dB(A).</p>
+   <div class="do">
+    <h3 style="margin-top:0">Vad man kan göra</h3>
+    <p>Begär ut från trafikkontoret (allmän handling): bullerutredningen och de trafiksäkerhetsåtgärder som var villkor innan 40 infördes, samt tjänsteutlåtandet bakom föreskrift 0180 2023:02318. Finns de inte, har man ett dokumenterat skäl att begära omprövning till 30.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap text">
+  <h2>Källor</h2>
+  <ul class="src">
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/detaljplaner/Pl_1137B__Plankarta__340325.pdf">Stadsplan Pl 1137B, plankarta 1939</a> <span class="note">(<a href="https://etjanster.stockholm.se/Byggochplantjansten/File/GetFileByFileRecNo?recNo=340325&amp;type=gplan">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/detaljplaner/2016-15389__Planbeskrivning_laga_kraft__8470367.pdf">Planbeskrivning 2016-15389</a>, s. 15 och 30 <span class="note">(<a href="https://etjanster.stockholm.se/Byggochplantjansten/File/GetFileByFileRecNo?recNo=8470367&amp;type=gplan">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/detaljplaner/2011-11878__Planbeskrivning_Dp_rev_Laga_kraft__3319273.pdf">Planbeskrivning 2011-11878</a>, s. 7: trafik och buller <span class="note">(<a href="https://etjanster.stockholm.se/Byggochplantjansten/File/GetFileByFileRecNo?recNo=3319273&amp;type=gplan">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/trafikbeslut/2015-03-pilotprojekt-hastighetsplan-slutrapport.pdf">Pilotprojekt Hastighetsplan Stockholm, slutrapport mars 2015</a>, Slättgårdsvägen på s. 68 <span class="note">(<a href="https://insynsverige.se/documentHandler.ashx?did=1809656">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/trafikbeslut/2015-trafikkontoret-tjansteutlatande-hastighetsplan.pdf">Trafikkontorets tjänsteutlåtande till trafiknämnden 2015</a> <span class="note">(<a href="https://insynsverige.se/documentHandler.ashx?did=1809635">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/trafikbeslut/2015-05-18-sammanstallning-remissvar.pdf">Sammanställning av remissvar, 18 maj 2015</a> <span class="note">(<a href="https://insynsverige.se/documentHandler.ashx?did=1809655">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/trafikbeslut/2015-04-30-trafikkontoret-pm.pdf">Trafikkontorets PM, 30 april 2015</a> <span class="note">(<a href="https://insynsverige.se/documentHandler.ashx?did=1809657">original</a>)</span></li>
+   <li><a href="https://github.com/chhib/slattgardsvagen/blob/main/trafikbeslut/0180-2023-02318-Slattgardsvagen.pdf">Lokal trafikföreskrift 0180 2023:02318 (40 km/h)</a>, källa: Transportstyrelsens RDT <span class="note">(<a href="https://rdt.transportstyrelsen.se/rdt/">RDT</a>)</span></li>
+  </ul>
+  <p>Alla dokument, maskinläsbara utskrifter av de 27 detaljplanerna längs gatan och den fullständiga genomgången med citat finns i <a href="https://github.com/chhib/slattgardsvagen">github.com/chhib/slattgardsvagen</a> (<a href="https://github.com/chhib/slattgardsvagen/blob/main/findings.md">genomgången</a>, <a href="https://github.com/chhib/slattgardsvagen/blob/main/detaljplaner/index.md">planförteckningen</a>).</p>
+  <p class="note">Sammanställt i december 2026 ur stadens egna dokument. Gatubredderna är uppmätta på en skannad karta och ungefärliga. Läsningen av hastighetsbeslutet har kontrollerats av två oberoende AI-modeller.</p>
+ </div>
+</footer>
+
+</body>
+</html>
