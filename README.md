@@ -11,6 +11,8 @@ samlade på ett ställe.
   Slättgårdsvägen som en av huvudgatorna, ut mot Södertäljevägen. Gatumarken är ungefär 25–30 m
   bred. På den södra delen finns en gul mittremsa, "område för trafikändamål". Kartan har en egen
   grön färg för gatuplantering, så mittremsan var troligen inte tänkt som allé.
+  Mittremsan och den andra körbanan byggdes aldrig. På den södra delen är gatan idag ungefär
+  17 m: gräskant, ett målat gång- och cykelfält, en körbana på 7 m och en gångbana.
 - **40 km/h** föreslogs i stadens hastighetsplan 2015. Skälen var:
   - glest med hus längs delar av gatan
   - bred sektion

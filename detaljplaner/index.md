@@ -2,7 +2,7 @@
 
 Hämtat 2026-12-07 från Stockholms stads [Bygg- och plantjänsten, Gällande planer](https://etjanster.stockholm.se/byggochplantjansten/gallandeplaner).
 Metod: stadens planfråga (`kartor.stockholm.se/bios/webquery … section=locate*gplanmap`) i 439 punkter längs gatan (adresspunkterna för nr 1–220 från Esri-geokodern i SWEREF99 18 00 och mittpunkterna mellan dem). Nummerspannet nedan är de adresspunkter som träffade planen; geokodern interpolerar nummer som inte finns, så spann över ca 115 är ungefärliga.
-PDF:erna ligger i den här mappen (gitignorerade, 79 MB). Länkarna nedan går till stadens öppna fil-URL.
+PDF:erna ligger i den här mappen. Länkarna nedan går till stadens öppna fil-URL.
 
 | Plan | Typ | Datum | Nummer längs gatan | Dokument |
 | --- | --- | --- | --- | --- |
