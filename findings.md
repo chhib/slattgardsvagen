@@ -23,7 +23,7 @@ documents are in [detaljplaner/](detaljplaner/) (PDF and a Markdown extract of e
   - Measured against the scale bar on a 400 dpi render (read by eye from a low-resolution scan,
     ±20 %):
     - the whole street area: about **25–30 m**;
-    - the yellow centre strip: about **6–8 m**;
+    - the yellow centre strip: about **6 m** (20 px at 3.13 px/m, re-measured 2026-12-07; the two carriageways about 8 m each, the planting edges about 3 m);
     - an ordinary side street (Johannisdalsgatan): about **11 m**.
   - Crop: [Pl_1137B__utsnitt-slattgardsvagen.png](detaljplaner/Pl_1137B__utsnitt-slattgardsvagen.png).
   - Neither the plan description nor the map says what the T strip is for. A reserved tram track
