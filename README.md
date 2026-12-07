@@ -20,8 +20,9 @@ samlade på ett ställe.
   - få korsningspunkter
   - att gatan ingår i huvudnätet för bil och buss
 
-  Stadens uttalade syfte med höjningarna var att motverka längre restider. Beslutet fattades i
-  lokal trafikföreskrift 0180 2023:02318.
+  Stadens uttalade syfte med höjningarna var att motverka längre restider. Trafiknämnden beslutade om
+  hastighetsplanen i september 2015. Åtgärder vid korsningarna godkändes 2017, och skylten kom troligen 2017–18. Nu gällande föreskrift är 0180 2023:02318.
+  Den första 40-föreskriften har vi inte hittat.
 - **Bullervillkoret.** Enligt staden ska en gata med 56–65 dBA inte få högre hastighet förrän
   bullret har utretts och åtgärder har vidtagits. Längs gatan har man mätt 60–65 dB(A). Någon
   sådan utredning har vi inte hittat.
